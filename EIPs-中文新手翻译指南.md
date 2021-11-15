@@ -10,7 +10,7 @@
 
 ## 2. Fork 此项目
 
-> 注意：如果你之前有 Fork 过，在开始新的翻译之前先[同步](https://help.github.com/articles/syncing-a-fork/)一下此仓库，否则可能无法找到认领的文章。<br/>
+> 注意：如果你之前有 Fork 过，在开始新的翻译之前先[同步](https://help.github.com/articles/syncing-a-fork/)一下此仓库，否则可能无法找到认领的文章，或者后面提交的 PR 会存在冲突<br/>
 > <img width="240" src="https://user-images.githubusercontent.com/10740043/140943951-44d86a77-148b-4186-8e44-f6176c5c7f01.png" /> <br/>
 > 操作如图，如果按钮可点击，说明需要进行同步，保证和本仓库的内容一致。
 
@@ -76,4 +76,10 @@
 
 审核人员将会对你提交的翻译进行 Review，可能会提出修改建议，等建议修改完善之后，审核人员确认你的翻译准确之后，将会通过你的翻译。
 系统会自动将你的翻译内容发布到 https://eips.ethlibrary.io/zh/ 上
+
+## 9. 开始新一轮的翻译
+
+在开始新的翻译之前先[同步](https://help.github.com/articles/syncing-a-fork/)一下此仓库，否则可能无法找到认领的文章，或者后面提交的 PR 会存在冲突<br/>
+<img width="240" src="https://user-images.githubusercontent.com/10740043/140943951-44d86a77-148b-4186-8e44-f6176c5c7f01.png" /> <br/>
+操作如图，如果按钮可点击，说明需要进行同步，保证和本仓库的内容一致。
 
